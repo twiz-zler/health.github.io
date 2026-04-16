@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Statistics & Quiz – Codeine</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Codeine Use: Statistics & Knowledge Check</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="effects.html">Effects</a></li>
+        <li><a href="risks.html">Risks</a></li>
+        <li><a href="stats.html" class="active">Stats & Quiz</a></li>
+        <li><a href="help.html">Get Help</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- U.S. STATISTICS -->
+    <section class="card">
+      <h2>U.S. Statistics</h2>
+      <ul>
+        <li><strong>Codeine Misuse (All Ages):</strong> About <strong>1.9 million people aged 12+</strong> misused codeine-containing products in 2022.</li>
+
+        <li><strong>Teens (12–17):</strong> <strong>2.2% of U.S. teens</strong> misused prescription opioids (including codeine) in 2023.</li>
+
+        <li><strong>Adults (18+):</strong> <strong>3.2% of U.S. adults</strong> misused prescription opioids in 2023.</li>
+      </ul>
+
+      <p class="source">
+        Sources: National Survey on Drug Use and Health (NSDUH), 2022–2023.
+      </p>
+    </section>
+
+    <!-- ILLINOIS STATISTICS -->
+    <section class="card">
+      <h2>Illinois Statistics</h2>
+      <ul>
+        <li><strong>Opioid Overdose Deaths:</strong> Illinois recorded <strong>3,261 opioid overdose deaths in 2022</strong>, an <strong>8.2% increase</strong> from 2021.</li>
+
+        <li><strong>Long-Term Trend:</strong> Since 2013, synthetic opioid deaths in Illinois have risen by <strong>over 3,300%</strong>.</li>
+
+        <li><strong>Illinois Teens:</strong> The Illinois Youth Risk Behavior Survey (YRBS) tracks prescription opioid misuse among high school students, including codeine.</li>
+      </ul>
+
+      <p class="source">
+        Sources: Illinois Department of Public Health (IDPH), 2022; Illinois YRBS.
+      </p>
+    </section>
+
+    <!-- CHICAGO STATISTICS -->
+    <section class="card">
+      <h2>Chicago Statistics</h2>
+      <ul>
+        <li><strong>Chicago Teens:</strong> The Chicago Youth Risk Behavior Survey reports prescription drug misuse among CPS high school students, including opioids like codeine.</li>
+
+        <li><strong>Local Trend:</strong> Chicago continues to see rising opioid-related ER visits and overdoses, especially among youth and young adults.</li>
+      </ul>
+
+      <p class="source">
+        Sources: Chicago Department of Public Health (CDPH); Chicago YRBS.
+      </p>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="card">
+      <h2>Knowledge Check Quiz</h2>
+      <p>Test what you’ve learned about codeine.</p>
+
+      <div id="quiz">
+
+        <!-- ORIGINAL QUESTIONS -->
+        <div class="quiz-question">
+          <p><strong>1.</strong> Codeine belongs to which drug category?</p>
+          <button class="quiz-option" data-correct="false">Stimulant</button>
+          <button class="quiz-option" data-correct="true">Opioid</button>
+          <button class="quiz-option" data-correct="false">Hallucinogen</button>
+        </div>
+
+        <div class="quiz-question">
+          <p><strong>2.</strong> Which of these is a serious sign of possible codeine overdose?</p>
+          <button class="quiz-option" data-correct="true">Very slow or stopped breathing</button>
+          <button class="quiz-option" data-correct="false">Feeling thirsty</button>
+          <button class="quiz-option" data-correct="false">Talking faster than usual</button>
+        </div>
+
+        <div class="quiz-question">
+          <p><strong>3.</strong> True or False: “Codeine is safe to misuse because it’s a prescription medicine.”</p>
+          <button class="quiz-option" data-correct="true">False</button>
+          <button class="quiz-option" data-correct="false">True</button>
+        </div>
+
+        <!-- NEW QUESTIONS -->
+        <div class="quiz-question">
+          <p><strong>4.</strong> What is one common slang name for codeine mixed with soda?</p>
+          <button class="quiz-option" data-correct="true">Lean</button>
+          <button class="quiz-option" data-correct="false">Ice</button>
+          <button class="quiz-option" data-correct="false">Dust</button>
+        </div>
+
+        <div class="quiz-question">
+          <p><strong>5.</strong> Which behavior is a warning sign of developing codeine addiction?</p>
+          <button class="quiz-option" data-correct="false">Drinking more water</button>
+          <button class="quiz-option" data-correct="true">Needing higher doses to feel the same effect</button>
+          <button class="quiz-option" data-correct="false">Sleeping earlier</button>
+        </div>
+
+        <div class="quiz-question">
+          <p><strong>6.</strong> Codeine becomes more dangerous when mixed with:</p>
+          <button class="quiz-option" data-correct="true">Alcohol or other depressants</button>
+          <button class="quiz-option" data-correct="false">Sports drinks</button>
+          <button class="quiz-option" data-correct="false">Caffeine</button>
+        </div>
+
+        <div class="quiz-question">
+          <p><strong>7.</strong> Long‑term misuse of codeine can lead to:</p>
+          <button class="quiz-option" data-correct="false">Improved memory</button>
+          <button class="quiz-option" data-correct="true">Depression and mood problems</button>
+          <button class="quiz-option" data-correct="false">Stronger immune system</button>
+        </div>
+
+        <div class="quiz-question">
+          <p><strong>8.</strong> True or False: Codeine is less addictive than other opioids.</p>
+          <button class="quiz-option" data-correct="false">True</button>
+          <button class="quiz-option" data-correct="true">False</button>
+        </div>
+
+        <button id="check-answers">Check My Answers</button>
+        <p id="quiz-result"></p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Understanding the data helps you make stronger choices.</p>
+  </footer>
+</body>
+</html>
